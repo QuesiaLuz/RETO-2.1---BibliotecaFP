@@ -17,3 +17,5 @@ public class PersistenciaCatalogoCsv {
         return Files.readAllLines(ruta, StandardCharsets.UTF_8);
     }
 }
+
+// TODO: conectar PersistenciaCatalogoCsv con el menú y controlar IOException.
