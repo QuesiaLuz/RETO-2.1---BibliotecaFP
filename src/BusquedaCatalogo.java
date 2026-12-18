@@ -7,3 +7,5 @@ public class BusquedaCatalogo {
         return campo.toLowerCase().contains(consulta.toLowerCase());
     }
 }
+
+// TODO: conectar BusquedaCatalogo.coincide(...) con el menú principal de la aplicación.
