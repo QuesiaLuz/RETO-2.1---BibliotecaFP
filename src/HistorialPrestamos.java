@@ -14,3 +14,5 @@ public class HistorialPrestamos {
         return new ArrayList<>(registros);
     }
 }
+
+// TODO: conectar HistorialPrestamos con el flujo de préstamos y devoluciones.
